@@ -1,0 +1,19 @@
+# Fichier de démonstration
+
+Ceci est un fichier créé pour tester les fonctionnalités de l'interface IA unifiée.
+
+## Contenu de test
+
+- L'IA peut lire ce fichier
+- Elle peut également créer des fichiers similaires
+- Les fichiers peuvent être uploadés vers Google Cloud Storage
+
+## Commandes à essayer
+
+1. "Lire le fichier test-demo.txt"
+2. "Crée un dossier demo"
+3. "Écris un message dans bonjour.txt"
+4. "Liste les fichiers du dossier actuel"
+
+Date de création: 2025-06-17
+Projet: Interface IA Unifiée
